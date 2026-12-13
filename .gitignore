@@ -1,0 +1,31 @@
+# build
+build/
+cmake-build-*/
+out/
+
+# coverage
+*.gcda
+*.gcno
+*.gcov
+coverage/
+lcov-report/
+
+# doxygen
+docs/html/
+docs/latex/
+
+# IDE
+.idea/
+.vscode/
+*.user
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Сompiled files
+*.db
+*.obj
+*.exe
+.vs/
